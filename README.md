@@ -1,26 +1,17 @@
 # Miguel Paulo
 
-I build web and mobile apps with TypeScript, React, Next.js and React Native. I’m finishing my Computer Engineering degree at ISTEC in Lisbon.
+I'm a software developer based in Lisbon, studying Computer Engineering. I work on web and mobile apps with TypeScript, React, Next.js and React Native.
 
-- [Barraco Show](https://show.oruipinto.com) runs live game shows on Twitch for up to 100 players per room.
-- [Gasosa](https://gasosa.app) compares fuel prices at more than 2,900 stations across Portugal.
-- [Apita](https://apita.app) helps friends organise football matches and split the pitch fee. It’s in private beta.
+## Web and mobile
 
-I’ve contributed to [tokscale](https://github.com/junhoyeo/tokscale/pulls?q=is%3Apr+author%3A27mfp+is%3Amerged) and [chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids/pulls?q=is%3Apr+author%3A27mfp+is%3Amerged). My Omarchy plugins bring [live scores](https://github.com/27mfp/miguel.omasports) and [VPN controls](https://github.com/27mfp/miguel.cyberghost) to the desktop bar.
+- [Barraco Show](https://show.oruipinto.com/) runs live quizzes on Twitch for up to 100 players per room. Hosts can rehearse with simulated players before going live.
+- [Gasosa](https://gasosa.app/) helps drivers compare fuel prices at over 2,900 stations across Portugal.
+- [Apita](https://apita.app/) helps friends organise football matches, manage a waiting list and split the pitch fee. It's in private beta.
 
-[Portfolio](https://miguelpaulo.xyz/) · [LinkedIn](https://www.linkedin.com/in/miguel-paulo/)
+The links open the apps. I keep the source code private. On these projects, I define requirements, review changes and test features. AI coding agents handle most of the implementation.
 
-<details>
-<summary>Português</summary>
+## Public projects
 
-Sou finalista de Engenharia Informática no ISTEC, em Lisboa. Desenvolvo aplicações web e móveis com TypeScript, React, Next.js e React Native.
-
-- O [Barraco Show](https://show.oruipinto.com) permite organizar concursos em direto na Twitch com até 100 jogadores por sala.
-- O [Gasosa](https://gasosa.app) compara preços de combustíveis em mais de 2 900 postos em Portugal.
-- O [Apita](https://apita.app) ajuda grupos de amigos a marcar futeboladas e a dividir o custo do campo. Está em beta privada.
-
-Contribuí para o [tokscale](https://github.com/junhoyeo/tokscale) e o [chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids). Criei dois plugins para a barra do Omarchy, um para [acompanhar resultados em direto](https://github.com/27mfp/miguel.omasports) e outro para [gerir a VPN](https://github.com/27mfp/miguel.cyberghost).
-
-[Portefólio](https://miguelpaulo.xyz/pt) · [LinkedIn](https://www.linkedin.com/in/miguel-paulo/)
-
-</details>
+- [OmaSports](https://github.com/27mfp/miguel.omasports) brings live scores, fixtures and league tables to the Omarchy bar.
+- [CyberGhost](https://github.com/27mfp/miguel.cyberghost) lets you switch VPN locations from the Omarchy bar.
+- [Plainly](https://github.com/27mfp/plainly) makes coded text easier to read on Reddit and other sites you choose.
