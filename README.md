@@ -1,4 +1,4 @@
-# Miguel Paulo
+# Miguel
 
 I'm a software developer based in Lisbon, studying Computer Engineering. I work on web and mobile apps with TypeScript, React, Next.js and React Native.
 
